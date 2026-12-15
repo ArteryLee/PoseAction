@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use PoseAction, its code or its weights, please cite our preprint."
+title: PoseAction
+type: software
+authors:
+  - family-names: Li
+    given-names: Zherui
+  - family-names: Yeow
+    given-names: Raye Chen-Hua
+repository-code: "https://github.com/ArteryLee/PoseAction-Release"
+preferred-citation:
+  type: article
+  title: "PoseAction: Action Recognition for Patients in the Ward using Deep Learning Approaches"
+  authors:
+    - family-names: Li
+      given-names: Zherui
+    - family-names: Yeow
+      given-names: Raye Chen-Hua
+  journal: "arXiv preprint arXiv:2310.03288"
+  year: 2023
+  doi: "10.48550/arXiv.2310.03288"
+  url: "https://arxiv.org/abs/2310.03288"
