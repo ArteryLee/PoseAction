@@ -64,6 +64,20 @@ python -m poseaction video camera:0 --models models --profile resnet101_8x8f_bas
 | **ResNet-101 Baseline** | **0.9882** | **0.9539** | **0.9535** | **0.9536** |
 | ResNet-101 DenseSerial | 0.9872 | 0.9532 | 0.9531 | 0.9531 |
 
+### Offline and online processing speed
+
+We tested both released weights on an **NVIDIA GeForce RTX 5090** and **AMD Ryzen 9 9950X3D** running Windows 11, PyTorch 2.9.1 and CUDA 13.0. Both tests used OpenPose BODY_25 at a height of 368 pixels and drew skeletons.
+
+- **Offline:** Five H.264 MP4 fall videos, 640 × 360 at 25 FPS (2,734 frames, 109.36 s, 5.05 MB total). Timing includes decoding, pose detection, tracking, action recognition and writing the annotated video and scores.
+- **Online:** HIK 2K Camera, 1280 × 720 at 30 FPS (29.93 FPS measured). Each model ran for 40 seconds with a rolling 64-frame window. The times below are webcam medians.
+
+| Released baseline | Offline FPS | Webcam preview FPS | Frame to preview | Classification per window | Time between scores | Scored pose to result |
+|---|---:|---:|---:|---:|---:|---:|
+| ResNet-50 | 50.45 | 29.95 | 24 ms | 135 ms | 268 ms | 1,206 ms |
+| ResNet-101 | 46.81 | 29.96 | 24 ms | 152 ms | 267 ms | 1,229 ms |
+
+Both previews kept up with the camera. Each model delivered **142 new scores** in 40 seconds, with the first score after 2.31 s. The classifier scores the middle of the window, so it waits for 31 more frames before inference. That explains why a result describes a pose about **1.2 seconds** behind the live picture. [Per-video speeds and timing details](docs/inference.md#timing-measurements)
+
 ## Disclaimer
 
 The PoseAction code and model weights are provided “as is,” without warranty of any kind, express or implied. **Use them at your own risk.**
