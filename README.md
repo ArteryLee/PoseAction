@@ -24,10 +24,10 @@ The two PoseAction checkpoints below instead recognize 12 staged actions from NT
 
 | Checkpoint | CLI profile | Use |
 |---|---|---|
-| [ResNet-101 Baseline](https://github.com/ArteryLee/PoseAction-Release/releases/download/v1.0.0/poseaction-r101.pth) · 262 MB | `resnet101_8x8f_baseline` | Best Table 1 mAP; used in the five paired demos and webcam tests |
-| [ResNet-50 Baseline](https://github.com/ArteryLee/PoseAction-Release/releases/download/v1.0.0/poseaction-r50-demo.pth) · 148 MB | `resnet50_4x16f_baseline` | Original Figure 18 run at 100,000 steps; used in the five paired demos |
+| [ResNet-101 Baseline](https://github.com/ArteryLee/PoseAction/releases/download/v1.0.0/poseaction-r101.pth) · 262 MB | `resnet101_8x8f_baseline` | Best Table 1 mAP; used in the five paired demos and webcam tests |
+| [ResNet-50 Baseline](https://github.com/ArteryLee/PoseAction/releases/download/v1.0.0/poseaction-r50-demo.pth) · 148 MB | `resnet50_4x16f_baseline` | Original Figure 18 run at 100,000 steps; used in the five paired demos |
 
-Both files contain model tensors only. The Figure 18 ResNet-50 is an **earlier training run** than the ResNet-50 in Table 1. [Download both models and checksums from v1.0.0](https://github.com/ArteryLee/PoseAction-Release/releases/tag/v1.0.0) · [Setup and integrity checks](docs/setup.md) · [Five case comparison](docs/inference.md#five-fall-examples)
+Both files contain model tensors only. The Figure 18 ResNet-50 is an **earlier training run** than the ResNet-50 in Table 1. [Download both models and checksums from v1.0.0](https://github.com/ArteryLee/PoseAction/releases/tag/v1.0.0) · [Setup and integrity checks](docs/setup.md) · [Five case comparison](docs/inference.md#five-fall-examples)
 
 ## Run PoseAction
 

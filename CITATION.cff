@@ -7,7 +7,7 @@ authors:
     given-names: Zherui
   - family-names: Yeow
     given-names: Raye Chen-Hua
-repository-code: "https://github.com/ArteryLee/PoseAction-Release"
+repository-code: "https://github.com/ArteryLee/PoseAction"
 preferred-citation:
   type: article
   title: "PoseAction: Action Recognition for Patients in the Ward using Deep Learning Approaches"

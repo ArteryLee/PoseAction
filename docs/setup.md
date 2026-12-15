@@ -5,8 +5,8 @@ reads OpenPose model files with OpenCV and runs both networks in PyTorch.
 You do not need a Caffe build, native OpenPose bindings or a custom CUDA extension.
 
 ```sh
-git clone https://github.com/ArteryLee/PoseAction-Release.git
-cd PoseAction-Release
+git clone https://github.com/ArteryLee/PoseAction.git
+cd PoseAction
 ```
 
 ### 1. Create a virtual environment
@@ -86,7 +86,7 @@ python -m poseaction.weights r50
 ```
 
 Each command downloads one tensor-only checkpoint from the
-[v1.0.0 release](https://github.com/ArteryLee/PoseAction-Release/releases/tag/v1.0.0)
+[v1.0.0 release](https://github.com/ArteryLee/PoseAction/releases/tag/v1.0.0)
 and verifies the SHA-256 hash. If you download the assets manually, keep the
 filenames, put them under `weights/`, and verify without a network request.
 

@@ -7,7 +7,7 @@ import tempfile
 import urllib.request
 from pathlib import Path
 
-BASE = "https://github.com/ArteryLee/PoseAction-Release/releases/download/v1.0.0/"
+BASE = "https://github.com/ArteryLee/PoseAction/releases/download/v1.0.0/"
 MODELS = {
     "r50": (
         "poseaction-r50-demo.pth",
